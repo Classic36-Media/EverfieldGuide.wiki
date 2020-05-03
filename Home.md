@@ -1,9 +1,13 @@
 Welcome to the The Barrel Survival Guide!
 
-##Tools
+# Tools
 
 * Basic Tools
 * Advanced Tools
 * Legendary Tools
 
-##Enhanced Survival
+# Enhanced Survival
+
+* Hydration
+* Hunger
+* Energy
