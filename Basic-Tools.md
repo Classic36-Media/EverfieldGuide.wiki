@@ -27,9 +27,11 @@ Use a sickle to harvest crops. There are 3 types of sickle: Stone, Iron and Diam
 ***
 
 **Firestriker**
+
 The firestriker acts as a flint and steel, but also a portable smelter! To use the smelting feature of a firestriker, right click while sneaking.
 
 ***
 
 **Grappling Hook**
+
 Use a grappling hook to quickly pull yourself up to high places! Right click with a grappling hook in your main hand to use.
