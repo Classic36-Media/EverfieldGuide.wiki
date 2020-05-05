@@ -1,4 +1,4 @@
-Welcome to the The Barrel Survival Guide!
+Welcome to the The Barrel Survival Guide! For additional help (such as claiming and commands), use /help in-game.
 
 # Tools
 
