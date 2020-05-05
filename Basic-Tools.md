@@ -3,15 +3,19 @@ The Barrel has many new tools and items that enhance the game. _The crafting rec
 # Tools
 
 **Hatchet**
+
 The hatchet is a basic starter axe, good for chopping down trees.
 
 **Mattock**
+
 The mattock is also another starter tool, which can be used to mine stone.
 
 **Shiv**
+
 The Shiv is a great starter weapon that inflicts poison on mobs when they are attacked.
 
 **Sickles**
+
 Use a sickle to harvest crops. There are 3 types of sickle: Stone, Iron and Diamond. The better the sickle, the higher the chance of the crops being dropped.
 
 **Firestriker**
