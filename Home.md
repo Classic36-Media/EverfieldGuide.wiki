@@ -2,7 +2,7 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 
 # Tools
 
-* Basic Tools
+* [Basic Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Basic-Tools)
 * Advanced Tools
 * Legendary Tools
 
