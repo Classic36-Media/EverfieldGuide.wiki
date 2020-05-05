@@ -8,6 +8,8 @@ When a player's energy is at max level, they might get some good effects (such a
 
 Throughout the day, a player's energy will naturally decrease slowly. Harder tasks, such as jumping, running and mining, will decrease a player's energy a little faster.
 
+***
+
 **Increase energy**
 
 When a player sleeps, their energy value will increase. If night can't be skipped, a player can lay in their bed and their energy will slowly climb. 
