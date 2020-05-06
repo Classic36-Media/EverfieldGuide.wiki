@@ -1,4 +1,4 @@
-The Barrel has many new tools and items that enhance the game. _The crafting recipes for these items can be found via the in-game Recipe Book in your inventory, crafting table or furnace._
+The Barrel has many new tools and items that enhance the game. _The crafting recipes for these items can be found via the in-game Recipe Book (green book icon) in your inventory, crafting table or furnace._
 
 # Tools
 
