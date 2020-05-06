@@ -2,7 +2,7 @@ Hydration, or thirst, is capped at 40 points. If Thirst drops to 0 points, the p
 
 ***
 
-# Thirst Points
+## Thirst Points
 
 What restores Thirst points?
 
@@ -19,13 +19,13 @@ What restores Thirst points?
 
 ***
 
-# Bowls of Water
+## Bowls of Water
 
 Craft a bowl and drop it into a water block to collect some water. Drink it to quench your thirst, but watch out! Drinking impure water has a 60% risk of getting poisoned for 4 seconds!
 
 ***
 
-# Water Bottles
+## Water Bottles
 
 Water bottles can be obtained by right-clicking a glass bottle in a water source. This water is also not purified and has a high risk of poisoning you for 4 seconds. To get rid of that risk, you'll need to clean or purify the water.
 
@@ -45,12 +45,12 @@ To purify water:
 
 ***
 
-# Coffee
+## Coffee
 
 Coffee can be crafted in a crafting table. The recipe can be found via the in-game Recipe Book in a crafting table.
 
 ***
 
-# How do I empty a container?
+## How do I empty a container?
 
 To empty a container, put it into a crafting table and you'll get an empty bowl or bottle back.
