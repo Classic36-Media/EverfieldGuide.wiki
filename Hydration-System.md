@@ -1,7 +1,5 @@
 Hydration, or thirst, is capped at 40 points. If Thirst drops to 0 points, the player will become dehydrated and start to lose health. You can check your Thirst status by looking at the Stats section of the scoreboard on the right side of your screen in-game.
 
-***
-
 ## Thirst Points
 
 What restores Thirst points?
@@ -17,13 +15,10 @@ What restores Thirst points?
 * Coffee = 21 points (also increases energy levels!)
 * Buckets of Milk = 26 points
 
-***
-
 ## Bowls of Water
 
 Craft a bowl and drop it into a water block to collect some water. Drink it to quench your thirst, but watch out! Drinking impure water has a 60% risk of getting poisoned for 4 seconds!
 
-***
 
 ## Water Bottles
 
@@ -43,13 +38,9 @@ To purify water:
 3. Fill the cauldron with water
 4. Fill glass bottles with water from the cauldron.
 
-***
-
 ## Coffee
 
 Coffee can be crafted in a crafting table. The recipe can be found via the in-game Recipe Book in a crafting table.
-
-***
 
 ## How do I empty a container?
 
