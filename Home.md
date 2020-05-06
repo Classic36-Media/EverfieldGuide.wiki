@@ -1,13 +1,13 @@
 Welcome to the The Barrel Survival Guide! For additional help (such as claiming and commands), use /help in-game.
 
-# Tools & Items
+## Custom Tools & Items
 
 * [Basic Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Basic-Tools)
 * [Advanced Tools & Armor](https://github.com/TheClassic36/TheBarrelGuide/wiki/Advanced-Tools-&-Armor)
 * [Legendary Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Legendary-Tools)
 * [Items](https://github.com/TheClassic36/TheBarrelGuide/wiki/Items)
 
-# New Mechanics
+## New Mechanics
 
 * [Hydration/Thirst](https://github.com/TheClassic36/TheBarrelGuide/wiki/Hydration-System)
 * [Hunger](https://github.com/TheClassic36/TheBarrelGuide/wiki/Hunger)
