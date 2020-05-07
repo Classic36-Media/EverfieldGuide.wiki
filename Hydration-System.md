@@ -4,6 +4,7 @@ Hydration, or thirst, is capped at 40 points. If Thirst drops to 0 points, the p
 
 What restores Thirst points?
 
+* Water Bottles (vanilla Minecraft) = 5 points
 * Melon Slices = 8 points
 * Dirty Water = 9 points
 * Bowls of Water = 10 points
