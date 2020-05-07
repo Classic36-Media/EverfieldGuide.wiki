@@ -7,8 +7,9 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 * [Legendary Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Legendary-Tools)
 * [Items](https://github.com/TheClassic36/TheBarrelGuide/wiki/Items)
 
-## New Mechanics
+## Enhancements
 
 * [Hydration/Thirst](https://github.com/TheClassic36/TheBarrelGuide/wiki/Hydration-System)
 * [Hunger](https://github.com/TheClassic36/TheBarrelGuide/wiki/Hunger)
 * [Energy](https://github.com/TheClassic36/TheBarrelGuide/wiki/Energy-System)
+* [Mobs](https://github.com/TheClassic36/TheBarrelGuide/wiki/Mobs)
