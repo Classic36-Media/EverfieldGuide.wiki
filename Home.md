@@ -13,3 +13,7 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 * [Hunger](https://github.com/TheClassic36/TheBarrelGuide/wiki/Hunger)
 * [Energy](https://github.com/TheClassic36/TheBarrelGuide/wiki/Energy-System)
 * [Mobs](https://github.com/TheClassic36/TheBarrelGuide/wiki/Mobs)
+
+## Rules
+
+[Click here](https://github.com/TheClassic36/TheBarrelGuide/wiki/Rules) to view the server's rules.
