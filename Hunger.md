@@ -1,4 +1,4 @@
-Hunger on The Barrel works very much like vanilla, with a few exceptions. It is currently measured on a 20 point scale, to match the hunger bar above your hotbar. 1 Hunger point = 0.5 on the Hunger Bar.
+Hunger on The Barrel works very much like vanilla, with a few exceptions. It is currently measured on a 20 point scale, to match the hunger bar above your hotbar (1 Hunger point = 0.5 on the Hunger Bar). You may notice the number go over 20 - this is saturation and can reach up to 40. It's unlikely you'll reach 40 as most foods in the game do not reward many saturation points.
 
 ## Raw Foods
 
