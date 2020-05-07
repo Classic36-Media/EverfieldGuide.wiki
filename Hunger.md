@@ -17,9 +17,3 @@ Beetroots increase your strength when consumed. Each beetroot you each will add 
 ## Poisonous Potato Antidote
 
 Poisonous potatoes can now remove all potion effects, like Buckets of Milk. However, eating one has a 60% chance to give you poison for 4 seconds.
-
-## Animal Breeding
-
-Small change to how chicken breeding works.
-
-Chickens now lay 1-4 eggs instead of spawning a chick. Eggs have a 100% chance to hatch a chick. It's weird to have instant baby chicks when breeding chickens.
