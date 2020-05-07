@@ -41,7 +41,7 @@ To purify water:
 
 ## Coffee
 
-Coffee can be crafted in a crafting table. The recipe can be found via the in-game Recipe Book in a crafting table.
+Coffee can be crafted in a crafting table. The recipe can be found via the in-game Recipe Book in a crafting table. To create coffee, you will need coffee beans (which you can get by putting cocoa beans into a smoker), cocoa beans, hot milk and purified water.
 
 ## How do I empty a container?
 
