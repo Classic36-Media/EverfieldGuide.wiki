@@ -1,0 +1,39 @@
+A number of smaller improvements have been made to the survival experience.
+
+- Reach-around block placement! Now you can build downwards and horizontally without having to crouch over the edge of a block!
+- Double doors can be opened with a single click (also compatible with redstone)
+- Doors can be knocked on
+- Custom Nether Portal shapes: the maximum radius of a portal is 20 blocks and portals cannot be smaller than vanilla portals
+- Crying Obsidian can be used as a block in Nether Portals
+- Poisonous Potatoes can be fed to baby animals to give them a 40% chance of remaining as a baby forever
+- Added /sit - now you can sit stairs... or the floor!
+- Added /lay - now you can lay on the floor!
+- Added /crawl - now you can crawl around on the floor!
+- Creepers have a 10% chance to not explode. Instead, they will turn into confetti/fireworks!
+- Right clicking an armour piece in your inventory will swap it for whatever armour you're currently wearing
+- Burning a vine with a flint & steel will now prevent the vine from growing
+- Players can attack mobs through tall grass
+- Increased drop chances of tridents to match Bedrock
+- Tridents enchanted with Loyalty will now return to the player when they are thrown into the void
+- Tridents are no longer teleported by portals
+- When throwing a trident with the off-hand, the trident will now return to the off-hand
+- Leaves decay at a much faster rate when there are no supporting logs, or when the leaves are not placed by the player. They will stay for a maximum of 60 seconds before decaying
+- Sounds that are usually played globally (Wither spawn, End Portal open, Dragon death) will now only play to players within 40 blocks of the source
+- Players can pat dogs and cats by sneaking & right clicking
+- Villagers follow emerald blocks to make them easier to move around the world
+- Animals in groups will now flee when one animal is attacked
+- Item frames can now be made invisible when clicked with shears (the item will remain visible)
+- Players that die are no longer forgiven by neutral mobs that have been angered
+- At least 20% of online players must sleep in order to skip the night
+- Disabled phantom spawns
+- Mini blocks (block heads) can be obtained from Wandering Traders
+- Dropping concrete powder into a cauldron full of water will now instantly harden it
+- Endermen can no longer pick up or place blocks
+- Disabled Creeper griefing
+- Disabled Ghast griefing
+- /free will now try to keep players out of water where possible
+- Players will now only drop their head when killed by another player, and have a 100% chance to do so
+- /homes is now organised in a menu format to make it easier to teleport between homes
+- Lots of performance improvements!
+- Snowballs and eggs now cause entities to be knocked back when hit
+- The Wither will now drop a Wither skull (not to be confused with a Wither Skeleton skull) when it is killed
