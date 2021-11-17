@@ -39,3 +39,7 @@ Replace \<flag> with one of the following flags:
 
 ## NoSnowForm
 * Prevents snow from forming in the claim
+
+
+## NoVineGrowth
+* Stops vines from growing in the claim
