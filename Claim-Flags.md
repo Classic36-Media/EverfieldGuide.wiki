@@ -4,7 +4,7 @@ To set a claim flag for the claim you are standing in, use **/gpflags setclaimfl
 
 Replace <flag> with one of the following flags:
 
-## AllowPVP
+### AllowPVP
 * Enable or disable PVP in your claim
 
 ## ChangeBiome
