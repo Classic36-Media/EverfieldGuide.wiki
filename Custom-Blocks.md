@@ -1,0 +1,46 @@
+The Barrel adds a number of custom blocks. Their crafting recipes can be found via the in-game Recipe Book (the green book icon found in any crafting interface).
+
+A list of our custom blocks can be found below:
+
+- Cherry Blossom Leaves
+- Red Autumn Leaves
+- Orange Autumn Leaves
+- Yellow Autumn Leaves
+- Winter Leaves
+- Polished Stone
+- Acacia Boards
+- Birch Boards
+- Jungle Boards
+- Dark Oak Boards
+- Oak Boards
+- Spruce Boards
+- Warped Boards
+- Crimson Boards
+- Mossy Deepslate
+- Mossy Cobbled Deepslate
+- Mossy Cobblestone Bricks
+- Small Permafrost Bricks
+- Small Granite Bricks
+- Small Andesite Bricks
+- Small Diorite Bricks
+- Small Deepslate Bricks
+- End Stone Tiles
+- Prismarine Tiles
+- Granite Bricks
+- Andesite Bricks
+- Diorite Bricks
+- Chiseled Andesite
+- Chiseled Granite
+- Chiseled Diorite
+- Chiseled Dark Prismarine
+- Stone Pillars
+- Andesite Pillars
+- Granite Pillars
+- Diorite Pillars
+- Deepslate Pillars
+- End Stone Pillars
+- Prismarine Pillars
+- Coloured Purpur Blocks (all 16 colours)
+- Terracotta Bricks (al 16 colours)
+- Abyssal Lantern
+- Infernal Lantern
