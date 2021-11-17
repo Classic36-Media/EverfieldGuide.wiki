@@ -1,8 +1,8 @@
 The Barrel utilises "claim flags" to allow players to configure their claims to suit their needs.
 
-To set a claim flag for the claim you are standing in, use **/gpflags setclaimflag <flag> [<parameters>]**.
+To set a claim flag for the claim you are standing in, use **/gpflags setclaimflag \<flag> [\<parameters>]**.
 
-Replace <flag> with one of the following flags:
+Replace \<flag> with one of the following flags:
 
 ## AllowPVP
 * Enable or disable PVP in your claim
