@@ -40,6 +40,14 @@ Replace \<flag> with one of the following flags:
 ## NoSnowForm
 * Prevents snow from forming in the claim
 
-
 ## NoVineGrowth
 * Stops vines from growing in the claim
+
+## NoVehicle
+* Prevent players from placing minecarts and boats inside the claim
+
+## OwnerFly
+* Allow the owner of the claim to fly in it
+
+## OwnerMemberFly
+* Allow the owner, and those with access trust or higher, to fly in the claim
