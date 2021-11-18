@@ -51,3 +51,6 @@ Replace \<flag> with one of the following flags:
 
 ## OwnerMemberFly
 * Allow the owner, and those with access trust or higher, to fly in the claim
+
+## ReadLecterns
+* Prevent players from taking books from lecterns inside claims - they can only read them
