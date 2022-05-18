@@ -9,7 +9,6 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 
 * [Claim Flags](https://github.com/TheClassic36/TheBarrelGuide/wiki/Claim-Flags)
 * [Mobs](https://github.com/TheClassic36/TheBarrelGuide/wiki/Mobs)
-* [Mob Heads](https://github.com/TheClassic36/TheBarrelGuide/wiki/Mob-Heads)
 * [Ender Dragon Fight](https://github.com/TheClassic36/TheBarrelGuide/wiki/Ender-Dragon-Fight)
 * [Alchemy (Cauldron Crafting)](https://github.com/TheClassic36/TheBarrelGuide/wiki/Alchemy)
 * [Misc Improvements](https://github.com/TheClassic36/TheBarrelGuide/wiki/Misc-Improvements)
