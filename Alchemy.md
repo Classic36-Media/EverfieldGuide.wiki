@@ -1,8 +1,8 @@
 Introduced in v11.30.0 is Alchemy - a new way to craft on The Barrel!
 
-## Cauldron Crafting
+# Cauldron Crafting
 
-# Bubbling Cauldrons
+### Bubbling Cauldrons
 
 In order to begin crafting with a cauldron, you will need a Bubbling Cauldron. Any vanilla cauldron will begin to bubble once these conditions are met:
 
@@ -16,7 +16,7 @@ Dropping an item inside of a bubbling cauldron will consume it and will become a
 
 Accidentally drop something into the cauldron that you didn't want to lose? Have extra ingredients that you can't get back? The cauldron remembers the exact item you dropped into it and you can retrieve any remaining ingredients by either collecting the water from the cauldron, removing the source of heat, or destroying the cauldron itself - be careful with the heat source underneath!
 
-# Cauldron Crafting Recipes
+### Cauldron Crafting Recipes
 
 There are currently 48 cauldron recipes.
 
@@ -53,11 +53,11 @@ There are currently 48 cauldron recipes.
 - **8x Gravel**: 8 cobblestone + 1 flint
 - **8x Sand**: 8 gravel + 1 flint
 
-## Entity Essence
+# Entity Essence
 
 Entity Essence is a new crafting material that can be collected from almost any entity in the world.
 
-# Essence Vials
+### Essence Vials
 
 To collect Entity Essence, you will need to craft Vials. To craft a vial, place 3 glass panes (any colour) in a "V" shape inside of a crafting table.
 
