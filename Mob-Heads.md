@@ -1,1 +1,0 @@
-When killing a mob on the server, they have a chance to drop a head. This chance will also increase with the Looting enchantment. Specific chances can be found [here](https://docs.google.com/spreadsheets/d/1DP7xZxI_8R3V7woXPylQ9U4-tIH1yT-77M7qOgO2U6o/edit#gid=0).
