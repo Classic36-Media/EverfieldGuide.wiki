@@ -18,7 +18,7 @@ Accidentally drop something into the cauldron that you didn't want to lose? Have
 
 ### Cauldron Crafting Recipes
 
-There are currently 48 cauldron recipes.
+There are currently 31 cauldron recipes.
 
 - **1x Beetroot**: 1x beetroot seeds + 1x bone meal
 - **1x Wheat**: 1x wheat seeds + 1x bone meal
@@ -39,7 +39,6 @@ There are currently 48 cauldron recipes.
 - **1x Redstone Ore**: 6x redstone + 1x stone
 - **2x Fermented Spider Eye**: 1x spider eye + 1x brown mushroom + 1x sugar
 - **2x Glowstone Dust**: 1x coal + 1x redstone
-- **8x Concrete**: 8x concrete powder (all 16 variants)
 - **1x Emerald**: 500 villager essence + 1 diamond
 - **1x Blaze Rod**: 50 blaze essence + 1 stick
 - **1x Ghast Tear**: 250 ghast essence + 1 iron nugget
