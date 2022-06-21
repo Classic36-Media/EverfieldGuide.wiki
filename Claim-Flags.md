@@ -1,6 +1,6 @@
 The Barrel utilises "claim flags" to allow players to configure their claims to suit their needs.
 
-To set a claim flag for the claim you are standing in, use **/setclaimflag \<flag> [\<parameters>]**.
+To set a claim flag for the claim you are standing in, use **/setclaimflag \<flag> [\<parameters>]**. To remove a claim flag for the claim you are standing in, use **/unsetclaimflag \<flag>**.
 
 Replace \<flag> with one of the following flags:
 
