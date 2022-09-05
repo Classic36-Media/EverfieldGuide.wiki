@@ -1,0 +1,55 @@
+The Barrel's Everfield server also has a few new items.
+
+- Torch of Lunacy
+	- A soul torch that makes Dune Blazes ignore you
+	- Has an 8% chance of being dropped by Sentries in the Pipelines
+- Infernal Wings
+	- Elytra but with extra protection like a chestplate
+	- 5% slower than Elytra when flying
+	- Can be enchanted with regular Elytra enchantments
+	- Crafted using an Infernal Feather and Elytra on a Smithing Table
+- Infernal Feather
+	- Used to craft Infernal Wings on a Smithing Table with an Elytra
+	- Has a 20% chance to be dropped by the Hovering Inferno
+- Unstable Powder
+	- When dropped on the ground, highlights all hostile mobs in a 30-block radius
+	- Dropped by Piglin Alchemists in the Forbidden Castle
+- Scroll of Returning
+	- A quick way to return to the Overworld from the Nether
+	- When interacting with a Scroll of Returning in the Nether, you will be teleported back to the Overworld
+	- Has a 50% chance of being dropped by Illusioners in the Sanctum
+- Ghastling Egg
+	- Will spawn a Ghastling once used
+	- Ghastlings protect the player from Ghasts
+	- Obtained by killing a Ghast that has Speed, Regeneration & Invisibility
+- Scout's Battle Helm
+	- A Netherite Helmet that increases the players speed the lower their health is
+	- Can be enchanted with any regular Helmet enchantments
+	- Has a 5% chance of being dropped by Piglin Scouts in the Forbidden Castle
+- Radiation Shield
+	- A shield that has the ability to poison nearby entities, including yourself, when blocking an attack
+	- Poisoning yourself can be avoided by wearing at least one piece of the Hazmat Suit
+	- Can be enchanted with any regular Shield enchantments
+	- Can be found in a barrel at the top of a Nether Reactor
+- Prismatic Shield
+	- A shield that has the ability to smite enemies that attack you
+	- Can be enchanted with any regular Shield enchantments
+	- Has a 20% chance to be dropped by the Hovering Inferno
+- Necrotic Shield
+	- A shield that has the ability to apply the Wither effect to entities
+	- Can be enchanted with any regular Shield enchantments
+	- Has a 20% chance to be dropped by the Hovering Inferno
+- Miner's Ale Potion
+	- Gives the player 15 minutes of Haste (faster mining speed)
+	- Can be found in a Barrel inside the Forbidden Castle's Brewing Room
+- Suspicious Brew
+	- Very good, little bad
+	- Can be found in a Barrel inside the Forbidden Castle's Brewing Room
+- Elixir of Undying
+	- A Totem of Undying but in potion form
+	- Gives the player Regeneration II for 1 minute, Resistance V for 30 seconds and Absorption IV for 4 minutes
+	- Can be found in a Barrel inside the Forbidden Castle's Brewing Room
+- Death Potion
+	- Make the game unplayable, unless you have a Bucket of Milk nearby
+	- Gives the player all negative effects in the game (except Darkness and Freezing) for infinite time
+	- Has a 0.0062% chance of being found in a chest in the Sanctum
