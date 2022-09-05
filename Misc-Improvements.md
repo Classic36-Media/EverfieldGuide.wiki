@@ -37,3 +37,5 @@ A number of smaller improvements have been made to the survival experience.
 - Lots of performance improvements!
 - Snowballs and eggs now cause entities to be knocked back when hit
 - The Wither will now drop a Wither skull (not to be confused with a Wither Skeleton skull) when it is killed
+- Anvils can be repaired by right clicking on them with Iron Blocks
+- Throwing Splash Water Bottles at players or entities on fire will extinguish them
