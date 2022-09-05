@@ -16,7 +16,7 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 
 ## Custom Mechanics
 
-* [Weapons & Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Weapons-Tools)
+* [Weapons & Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Weapons-&-Tools)
 * [Items](https://github.com/TheClassic36/TheBarrelGuide/wiki/Items)
 * [Custom Crafting Recipes](https://github.com/TheClassic36/TheBarrelGuide/wiki/Custom-Recipes)
 * [Custom Blocks](https://github.com/TheClassic36/TheBarrelGuide/wiki/Custom-Blocks)
