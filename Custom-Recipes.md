@@ -1,4 +1,4 @@
-The Barrel Survival enhances the survival experience by adding a number of custom crafting & smelting recipes. The specific crafting recipes can be found in-game via the Recipe Book (green book in a crafting GUI)
+The Barrel Vanilla SMP & Everfield Survival server enhance the survival experience by adding a number of custom crafting & smelting recipes. The specific crafting recipes can be found in-game via the Recipe Book (green book in a crafting GUI)
 
 - Rotten Flesh can be smelted in a regular furnace to be turned into Leather
 - Horse armour can be crafted with 6 materials (Gold, Iron or Diamond) and a Saddle
@@ -12,6 +12,16 @@ The Barrel Survival enhances the survival experience by adding a number of custo
 - Rotation Wrenches can be crafted using 2 Blaze Rods and 1 Gold Ingot
 - Each type of ice block can be 'unpacked': 1 Blue Ice block in a Crafting Table will return 9 Packed Ice, 1 Packed Ice in a Crafting Table will return 9 Ice
 - Putting 1 Wool Block into a Crafting Table will return 4 String
+- Cobbled Deepslate can be used instead of Cobblestone in the crafting recipes for the following items:
+   - Pistons
+   - Observers
+   - Dispensers
+   - Droppers
+   - Brewing Stands
+   - Levers
+- Deepslate can be crafted into Cobbled Deepslate in a 2x2 arrangement
+- Amethyst Blocks can be crafted into 4 Amethyst Shards
+- Saddles can now be crafted using 3 Leather, 2 String & 2 Iron Ingots
 
 We also made some minor adjustments to existing recipes:
 
