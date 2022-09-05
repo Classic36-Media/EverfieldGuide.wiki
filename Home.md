@@ -1,6 +1,6 @@
 Welcome to the The Barrel Survival Guide! For additional help (such as claiming and commands), use /help in-game.
 
-### Vanilla SMP
+# Vanilla SMP
 
 ## Custom Mechanics
 
@@ -12,7 +12,7 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 * [Ender Dragon Fight](https://github.com/TheClassic36/TheBarrelGuide/wiki/Ender-Dragon-Fight)
 * [Misc Improvements](https://github.com/TheClassic36/TheBarrelGuide/wiki/Misc-Improvements)
 
-### Everfield
+# Everfield
 
 ## Custom Mechanics
 
