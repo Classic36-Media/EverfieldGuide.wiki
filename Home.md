@@ -16,6 +16,7 @@ Welcome to the The Barrel Survival Guide! For additional help (such as claiming 
 
 ## Custom Mechanics
 
+* [Biomes & Structures](https://github.com/TheClassic36/TheBarrelGuide/wiki/Biomes-&-Structures)
 * [Weapons & Tools](https://github.com/TheClassic36/TheBarrelGuide/wiki/Weapons-&-Tools)
 * [Items](https://github.com/TheClassic36/TheBarrelGuide/wiki/Items)
 * [Custom Crafting Recipes](https://github.com/TheClassic36/TheBarrelGuide/wiki/Custom-Recipes)
