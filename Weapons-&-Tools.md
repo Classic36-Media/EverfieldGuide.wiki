@@ -2,105 +2,105 @@ The Barrel's Everfield server has a number of custom weapons and tools.
 
 ### Weapons
 
-	- Blazing Hatchet
-		- Acts as a Diamond Axe but can launch enemies into the air with a fireball
-		- Also turns any type of flamable wood log into charcoal when mined
-		- Can be upgraded with Netherite & retain its properties
-		- All regular axe enchantments can be applied to it
-		- Found in the Throne Room of the Forbidden Castle in the Nether
-	- Chilling Blade
-		- Acts as a Diamond Sword but can give entities the Slowness effect
-		- Holding it while wearing armor enchanted with Thorns can activate its freezing ability and slow down entities nearby
-		- Can be upgraded with Netherite & retain its properties
-		- All regular sword enchantments can be applied to it
-		- Found in the Icy Room of the Forbidden Castle in the Nether
-	- Holy Wrath
-		- Acts as a crossbow, but can set targets on fire
-		- When used with Spectral arrows, it summons 24 flaming arrows in a circular pattern
-		- Tipped Arrows will also work with the Holy Wrath
-		- Can be enchanted with Mending, Quick Charge and Unbreaking - Multishot and Piercing do not work
-		- Dropped by Sanctum Vault Guards, which can be found in the Sanctum in the Nether
-	- Daybreaker
-		- Acts as a Netherite Sword
-		- Mobs killed with the Daybreaker have a chance to drop Gold Nuggets when killed
-		- All regular sword enchantments can be applied to it
-		- Found in the Labyrinth under the Sanctum in the Nether
-	- Warping Witherblade
-		- Acts as a Netherite Sword
-		- Has a 75% chance to afflict mobs with the Wither effect when struck
-		- Holding it while wearing armor enchanted with Thorns can activate its Wither effect to entities nearby
-		- All regular sword enchantments can be applied to it
-		- Has a 20% chance of being dropped by the Wither when it is killed in a Warped Forest or an Inverted Forest
-	- Greatsword of Sacrifice
-		- Acts as a Netherite Sword
-		- Slow attack speed sword that drains your health, but deals massive damage in return
-		- If a mob is affected by your Thorns armor while you are holding the sword, the health draining affect will be activated
-		- All regular sword enchantments can be applied to it
-		- Has a 50% chance of spawning on the top of the Forbidden Castle's main tower
-	- Scarlet Dagger
-		- Acts as a Netherite Sword
-		- Slightly faster than a Netherite Sword, but slightly reduced damage as well
-		- Also has the ability to slightly heal you when damaging mobs
-		- Holding it while wearing armor enchanted with Thorns can activate its healing ability
-		- All regular sword enchantments can be applied to it
-		- Has a 50% chance of spawning on the top of the Forbidden Castle's main tower
-	- Withersbane
-		- Acts as a Gold Sword
-		- Enchanted with Mending & Unbreaking VIII
-		- Has the ability to spread its damage from undead entities to other undead entities
-		- Holding it while wearing armor enchanted with Thorns can activate its ability
-		- All regular sword enchantments can be applied to it
-		- Found in the "war map" room of the Forbidden Castle
-	- Piglin Slayer
-		- A mysterious sword
-		- Enchanted with Smite V, Knockback II, Looting III and Fire Aspect II
-		- All regular sword enchantments can be applied to it
-		- Found in Barrels inside a Ruined Lab in the Nether
-	- Multiplex Crossbow
-		- A crossbow that has the ability to launch a short-range, high spread blast of fiery arrows
-		- Can be enchanted with Mending, Quick Charge & Unbreaking - Multishot & Piercing do not work
-		- Found at the top of the Forbidden Castle's open towers
-	- Sentry's Wrath
-		- A crossbow that shoots out a slow-moving bolt of lightning, until it strikes something
-		- Once the lightning strikes something, it will explode
-		- Has a cooldown (indicated by an auditory cue) - if shot before the cooldown, the wielder will be electrocuted
-		- Enchanted with Mending & Piercing VI
-		- Can be enchanted with Quick Charge & Unbreaking
-		- If enchanted with Multishot, it will lost 25 durability when trying to use it without Spectral Arrows
-		- Trying to put the item in a Grindstone will cause it to explode, damaging you and destroying the crossbow
-		- Found in a special room within the Forbiden Castle
-	- Firestorm
-		- A crossbow that shoots a magical fireball that will explode on impact
-		- Enchanted with Mending, Quick Charge I and Piercing V
-		- Cannot be upgraded with other enchantments
-		- The weapon will be destroyed if used in a Grindstone
-		- If used without Spectral Arrows, the Firestorm will lose 25 durability and explode, hurting you
-		- Has a 20% chance to be dropped by the Hovering Inferno
-	- Ragnarok
-		- A bow with the ability to summon a lightning bolt that will strike any entity that comes in contact with an electral trail left by a bow shot
-		- If charged for too long, the player will be struck by lightning
-		- Can be enchanted with Infinity, Mending and Unbreaking - Power, Punch and tipped arrows have no effects
-		- Found in a dead-end corridor in the Labyrinthine hidden crypt of the Sanctum
-	- Trailblazer
-		- A bow that can pierce through mobs
-		- Arrows explode on impact with blocks
-		- If used with Spectral Arrows, a trail of fire is left behind
-		- If used too quickly, the player can be set on fire
-		- Damage and effects scale up the longer the bow is held back
-		- Cannot be used during or after rain, or after it has been underwater
-		- Can be enchanted with Power, Punch, Unbreaking, Infinity or Mending
-		- Has a 20% chance to be dropped by the Hovering Inferno
-	- Voltaic Trident
-		- A trident that creates a sphere of electricity where it lands, damaging any entities inside
-		- Enchanted with Loyalty I
-		- Can be enchanted with Loyalty, Unbreaking and Mending - Impaling has no effect on it
-		- Enchanting it with Channelling or trying to put it in a Grindstone will cause it to be struck with lightning
-		- If enchanted with Riptide, it will lose its ability
-		- Found at the top of the Forbidden Castle's clock tower
+- Blazing Hatchet
+	- Acts as a Diamond Axe but can launch enemies into the air with a fireball
+	- Also turns any type of flamable wood log into charcoal when mined
+	- Can be upgraded with Netherite & retain its properties
+	- All regular axe enchantments can be applied to it
+	- Found in the Throne Room of the Forbidden Castle in the Nether
+- Chilling Blade
+	- Acts as a Diamond Sword but can give entities the Slowness effect
+	- Holding it while wearing armor enchanted with Thorns can activate its freezing ability and slow down entities nearby
+	- Can be upgraded with Netherite & retain its properties
+	- All regular sword enchantments can be applied to it
+	- Found in the Icy Room of the Forbidden Castle in the Nether
+- Holy Wrath
+	- Acts as a crossbow, but can set targets on fire
+	- When used with Spectral arrows, it summons 24 flaming arrows in a circular pattern
+	- Tipped Arrows will also work with the Holy Wrath
+	- Can be enchanted with Mending, Quick Charge and Unbreaking - Multishot and Piercing do not work
+	- Dropped by Sanctum Vault Guards, which can be found in the Sanctum in the Nether
+- Daybreaker
+	- Acts as a Netherite Sword
+	- Mobs killed with the Daybreaker have a chance to drop Gold Nuggets when killed
+	- All regular sword enchantments can be applied to it
+	- Found in the Labyrinth under the Sanctum in the Nether
+- Warping Witherblade
+	- Acts as a Netherite Sword
+	- Has a 75% chance to afflict mobs with the Wither effect when struck
+	- Holding it while wearing armor enchanted with Thorns can activate its Wither effect to entities nearby
+	- All regular sword enchantments can be applied to it
+	- Has a 20% chance of being dropped by the Wither when it is killed in a Warped Forest or an Inverted Forest
+- Greatsword of Sacrifice
+	- Acts as a Netherite Sword
+	- Slow attack speed sword that drains your health, but deals massive damage in return
+	- If a mob is affected by your Thorns armor while you are holding the sword, the health draining affect will be activated
+	- All regular sword enchantments can be applied to it
+	- Has a 50% chance of spawning on the top of the Forbidden Castle's main tower
+- Scarlet Dagger
+	- Acts as a Netherite Sword
+	- Slightly faster than a Netherite Sword, but slightly reduced damage as well
+	- Also has the ability to slightly heal you when damaging mobs
+	- Holding it while wearing armor enchanted with Thorns can activate its healing ability
+	- All regular sword enchantments can be applied to it
+	- Has a 50% chance of spawning on the top of the Forbidden Castle's main tower
+- Withersbane
+	- Acts as a Gold Sword
+	- Enchanted with Mending & Unbreaking VIII
+	- Has the ability to spread its damage from undead entities to other undead entities
+	- Holding it while wearing armor enchanted with Thorns can activate its ability
+	- All regular sword enchantments can be applied to it
+	- Found in the "war map" room of the Forbidden Castle
+- Piglin Slayer
+	- A mysterious sword
+	- Enchanted with Smite V, Knockback II, Looting III and Fire Aspect II
+	- All regular sword enchantments can be applied to it
+	- Found in Barrels inside a Ruined Lab in the Nether
+- Multiplex Crossbow
+	- A crossbow that has the ability to launch a short-range, high spread blast of fiery arrows
+	- Can be enchanted with Mending, Quick Charge & Unbreaking - Multishot & Piercing do not work
+	- Found at the top of the Forbidden Castle's open towers
+- Sentry's Wrath
+	- A crossbow that shoots out a slow-moving bolt of lightning, until it strikes something
+	- Once the lightning strikes something, it will explode
+	- Has a cooldown (indicated by an auditory cue) - if shot before the cooldown, the wielder will be electrocuted
+	- Enchanted with Mending & Piercing VI
+	- Can be enchanted with Quick Charge & Unbreaking
+	- If enchanted with Multishot, it will lost 25 durability when trying to use it without Spectral Arrows
+	- Trying to put the item in a Grindstone will cause it to explode, damaging you and destroying the crossbow
+	- Found in a special room within the Forbiden Castle
+- Firestorm
+	- A crossbow that shoots a magical fireball that will explode on impact
+	- Enchanted with Mending, Quick Charge I and Piercing V
+	- Cannot be upgraded with other enchantments
+	- The weapon will be destroyed if used in a Grindstone
+	- If used without Spectral Arrows, the Firestorm will lose 25 durability and explode, hurting you
+	- Has a 20% chance to be dropped by the Hovering Inferno
+- Ragnarok
+	- A bow with the ability to summon a lightning bolt that will strike any entity that comes in contact with an electral trail left by a bow shot
+	- If charged for too long, the player will be struck by lightning
+	- Can be enchanted with Infinity, Mending and Unbreaking - Power, Punch and tipped arrows have no effects
+	- Found in a dead-end corridor in the Labyrinthine hidden crypt of the Sanctum
+- Trailblazer
+	- A bow that can pierce through mobs
+	- Arrows explode on impact with blocks
+	- If used with Spectral Arrows, a trail of fire is left behind
+	- If used too quickly, the player can be set on fire
+	- Damage and effects scale up the longer the bow is held back
+	- Cannot be used during or after rain, or after it has been underwater
+	- Can be enchanted with Power, Punch, Unbreaking, Infinity or Mending
+	- Has a 20% chance to be dropped by the Hovering Inferno
+- Voltaic Trident
+	- A trident that creates a sphere of electricity where it lands, damaging any entities inside
+	- Enchanted with Loyalty I
+	- Can be enchanted with Loyalty, Unbreaking and Mending - Impaling has no effect on it
+	- Enchanting it with Channelling or trying to put it in a Grindstone will cause it to be struck with lightning
+	- If enchanted with Riptide, it will lose its ability
+	- Found at the top of the Forbidden Castle's clock tower
 
 ### Tools
 
-	- Hefty Pickaxe
-		- A Diamond Pickaxe that has the ability to mine random blocks around a block you mined in the Nether
-		- Can be upgraded with Netherite & retain its ability
-		- Found on an Armor Stand in the Blacksmith Room of the Forbidden Castle
+- Hefty Pickaxe
+	- A Diamond Pickaxe that has the ability to mine random blocks around a block you mined in the Nether
+	- Can be upgraded with Netherite & retain its ability
+	- Found on an Armor Stand in the Blacksmith Room of the Forbidden Castle
