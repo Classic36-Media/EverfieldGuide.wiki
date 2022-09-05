@@ -16,6 +16,7 @@ A list of our custom blocks can be found below:
 - Spruce Boards
 - Warped Boards
 - Crimson Boards
+- Mangrove Boards
 - Mossy Deepslate
 - Mossy Cobbled Deepslate
 - Mossy Cobblestone Bricks
@@ -29,18 +30,31 @@ A list of our custom blocks can be found below:
 - Granite Bricks
 - Andesite Bricks
 - Diorite Bricks
-- Chiseled Andesite
-- Chiseled Granite
-- Chiseled Diorite
+- Calcite Bricks
+- Tuff Bricks
+- Dripstone Bricks
+- Chiseled Andesite Bricks
+- Chiseled Granite Bricks
+- Chiseled Diorite Bricks
+- Chiseled Calcite Bricks
+- Chiseled Tuff Bricks
+- Chiseled Deepslate Bricks
 - Chiseled Dark Prismarine
 - Stone Pillars
 - Andesite Pillars
 - Granite Pillars
 - Diorite Pillars
 - Deepslate Pillars
+- Calcite Pillars
+- Tuff Pillars
+- Dripstone Pillars
 - End Stone Pillars
 - Prismarine Pillars
+- Polished Calcite
+- Polished Tuff
+- Polished Dripstone
 - Coloured Purpur Blocks (all 16 colours)
-- Terracotta Bricks (al 16 colours)
+- Terracotta Bricks (all 16 colours)
 - Abyssal Lantern
 - Infernal Lantern
+- Sculk Marrow
