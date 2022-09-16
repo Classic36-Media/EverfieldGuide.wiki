@@ -5,17 +5,31 @@ The Barrel Everfield has made a few changes to mobs, which you can read about be
 - Killer Bunny: 1% spawning chance, 8 health, deals 6 damage
 
 # New Mobs:
-- Piglins: New variants found in the Nether, including Paratroopers, Knights, Miners and more
-- Wither Skeletons: New variants found in new Nether structures, including Warriors and Researchers
-- Dune Blaze: Founds in new Nether biomes
-- Ghastling: Protects the player from Ghasts by zapping nearby Ghast Fireballs
-- Restless Spirit: ????, found in the Nether
-- Mobs of the Sanctum: Found in the Sanctum in the Nether
-- Torte: owner of Quartz Kitchens
+- Piglins
+	- New variants found in the Nether, including Paratroopers, Knights, Miners and more
+- Wither Skeletons
+	- New variants found in new Nether structures, including Warriors and Researchers
+- Dune Blaze
+	- Founds in new Nether biomes
+- Ghastling
+	- Protects the player from Ghasts by zapping nearby Ghast Fireballs
+	- Found as prisoners in Abandoned Towers
+- Restless Spirit
+	- ?????
+	- Found in the Nether
+- Mobs of the Sanctum
+	- Found in the Sanctum in the Nether
+- Torte
+	- Owner of Quartz Kitchens
 - Skeleton Chefs
-- Nether Reactor Director: Director of the Nether Reactor
+	- Employees of Quartz Kitchens
+- Nether Reactor Director
+	- Director of the Nether Reactor
+	- Found at... you guessed it... Nether Reactors
 - Sentries
+	- Found in various structures in the Nether
 - Toxic Slimes
+	- Can be found in Toxic Heaps and other related biomes & structures
 
 # New Bosses:
 - The Hovering Inferno: 
