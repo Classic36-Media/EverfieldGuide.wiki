@@ -1,8 +1,12 @@
 The Barrel Everfield has made a few changes to mobs, which you can read about below.
 
 # Existing Mobs:
-- Charged Creeper: now spawn naturally, 3% chance
-- Killer Bunny: 1% spawning chance, 8 health, deals 6 damage
+- Charged Creeper
+	- 3% chance of spawning naturally
+- Killer Bunny
+	- 1% chance of spawning naturally
+	- Has 8 health
+	- Deals 6 damage (3 hearts)
 
 # New Mobs:
 - Piglins
