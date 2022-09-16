@@ -21,7 +21,9 @@ The Barrel's Everfield server also has a few new items.
 - Ghastling Egg
 	- Will spawn a Ghastling once used
 	- Ghastlings protect the player from Ghasts
-	- Obtained by killing a Ghast that has Speed, Regeneration & Invisibility
+	- Cannot be obtained (as of v12.10.0)
+- Restless Nature
+        - Dropped by Restless Spirits
 - Scout's Battle Helm
 	- A Netherite Helmet that increases the players speed the lower their health is
 	- Can be enchanted with any regular Helmet enchantments
