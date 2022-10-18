@@ -41,3 +41,4 @@ A number of smaller improvements have been made to the survival experience.
 - Throwing Splash Water Bottles at players or entities on fire will extinguish them
 - Bonemeal can be used on Nether Wart, Sugarcane & Cacti - compatible with Dispensers
 - Enchantments can now be transferred from armour, weapons and tools to books - place enchanted item and a book in a Grindstone
+- Boats can ascend blocks - press your jump button to move the boat up a block!
