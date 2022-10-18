@@ -101,8 +101,19 @@ The Barrel Everfield completely overhauls terrain generation for the Overworld, 
 		- Old Growth Spruce Taiga
 		- Forested Highlands
 		- Shield
+- Old Manor
+	- Mansion full of witches
+	- Found in:
+		- Dark Forests
+		- Old Growth Taigas
+- Abandoned Camps
+- Abandoned Chapels
+- Graveyards
+- Spooky Ruins
+	- Found in:
+		- Dark Forests
 
-Nether Biomes
+## Nether Biomes
 
 - Nether Wastes (vanilla)
 - Basalt Deltas (vanilla)
