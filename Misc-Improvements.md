@@ -39,3 +39,5 @@ A number of smaller improvements have been made to the survival experience.
 - The Wither will now drop a Wither skull (not to be confused with a Wither Skeleton skull) when it is killed
 - Anvils can be repaired by right clicking on them with Iron Blocks
 - Throwing Splash Water Bottles at players or entities on fire will extinguish them
+- Bonemeal can be used on Nether Wart, Sugarcane & Cacti - compatible with Dispensers
+- Enchantments can now be transferred from armour, weapons and tools to books - place enchanted item and a book in a Grindstone
