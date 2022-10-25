@@ -1,7 +1,7 @@
 ## Premium Rank
 
 Rank Cost: 500,000 Coins
-* Can be purchased in Vanilla SMP or Everfield.
+* Can only be purchased in Vanilla SMP or Everfield.
 
 ### Global Perks
 
@@ -11,6 +11,10 @@ Rank Cost: 500,000 Coins
 * Open 4 and 5-Star Cosmic Boxes
 * Open multiple Cosmic Boxes at the same time
 * Exclusive Monthly Cosmic Box
+
+### Hub Perks
+
+* Coming Soon!
 
 ### Vanilla SMP Perks
 
@@ -42,9 +46,15 @@ Rank requirements (on one or more platforms):
 
 ### Global Perks
 
+Same as Premium rank Global perks, plus:
+
 * Forcefield (/ff)
 * All Morph Cosmetics
 * Exclusive Monthly Cosmic Box
+
+### Hub Perks
+
+* Coming Soon!
 
 ### Everfield Perks
 
