@@ -7,6 +7,7 @@ Rank Cost: 500,000 Coins
 
 * All Animated Hats
 * All Emotes
+* 5 exclusive Hats
 * Cosmic Box Opening Animations
 * Open 4 and 5-Star Cosmic Boxes
 * Open multiple Cosmic Boxes at the same time
@@ -50,6 +51,7 @@ Same as Premium rank Global perks, plus:
 
 * Forcefield (/ff)
 * All Morph Cosmetics
+* 4 exclusive hats
 * Exclusive Monthly Cosmic Box
 
 ### Hub Perks
