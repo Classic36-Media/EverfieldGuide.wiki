@@ -15,7 +15,8 @@ Rank Cost: 500,000 Coins
 
 ### Hub Perks
 
-* Coming Soon!
+* /fly
+* /ptimes
 
 ### Vanilla SMP Perks
 
@@ -56,7 +57,9 @@ Same as Premium rank Global perks, plus:
 
 ### Hub Perks
 
-* Coming Soon!
+Same as Premium rank Hub perks.
+
+More coming soon!
 
 ### Everfield Perks
 
