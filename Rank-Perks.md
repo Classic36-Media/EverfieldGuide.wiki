@@ -7,7 +7,7 @@ Rank Cost: 500,000 Coins
 
 * All Animated Hats
 * All Emotes
-* 5 exclusive Hats
+* 5 exclusive hats
 * Cosmic Box Opening Animations
 * Open 4 and 5-Star Cosmic Boxes
 * Open multiple Cosmic Boxes at the same time
