@@ -63,6 +63,7 @@ Temperature: 2C to 15C
 * The following mobs can spawn almost everywhere:
    * Bats (at night)
    * Foxes
+   * Frogs
    * Mooshrooms
 * The following mobs have increased spawn rates:
    * Spiders
