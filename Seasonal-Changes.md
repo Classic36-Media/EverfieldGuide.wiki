@@ -1,5 +1,3 @@
-# Everfield Seasonal Changes
-
 Everfield has a calendar system. As the calendar progresses throughout the year, the seasons change and the world changes along with it.
 
 The current season can be checked with /season. 
