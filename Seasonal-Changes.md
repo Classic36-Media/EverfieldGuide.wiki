@@ -8,6 +8,8 @@ In case of resource pack conflicts, seasonal colour changes can be toggled with 
 
 Starts on March 1 and ends on May 31
 
+Temperature = 3C to 17C
+
 * Snow and ice that formed in the winter will melt
 * Flowers grow almost everywhere
 * Some trees become cherry blossom trees
@@ -24,6 +26,8 @@ Starts on March 1 and ends on May 31
 ## Summer
 
 Starts on June 1 and ends on August 31
+
+Temperature = 20C to 40C
 
 * Flowers that grew in spring will die off
 * Grass in most biomes becomes lush green in colour
@@ -45,6 +49,8 @@ Starts on June 1 and ends on August 31
 
 Starts on September 1 and ends on November 30
 
+Temperature: 2C to 15C
+
 * Berry Bushes that grew in summer will die off
 * Grass turns light brown
 * Leaves turn orange, yellow and brown (and a light blue colour in colder biomes)
@@ -65,6 +71,8 @@ Starts on September 1 and ends on November 30
 ## Winter
 
 Starts on December 1 and ends on February 28
+
+Temperature = -10C to 0C
 
 * Grass and leaves become snowy
 * The sky becomes gray/white
