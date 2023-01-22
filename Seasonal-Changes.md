@@ -1,8 +1,8 @@
-## Everfield Seasonal Changes
+# Everfield Seasonal Changes
 
 Everfield has a calendar system. As the calendar progresses throughout the year, the seasons change and the world changes along with it.
 
-# Spring
+### Spring
 
 Starts on March 1 and ends on May 31
 
@@ -16,7 +16,7 @@ Starts on March 1 and ends on May 31
    * Chickens
    * Bees
 
-# Summer
+### Summer
 
 Starts on June 1 and ends on August 31
 
@@ -34,7 +34,7 @@ Starts on June 1 and ends on August 31
    * Ocelots
    * Husks
 
-# Fall
+### Fall
 
 Starts on September 1 and ends on November 30
 
@@ -51,7 +51,7 @@ Starts on September 1 and ends on November 30
    * Mooshrooms
    * Spiders
 
-# Winter
+### Winter
 
 Starts on December 1 and ends on February 28
 
