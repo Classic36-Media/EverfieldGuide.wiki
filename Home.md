@@ -21,12 +21,14 @@ Welcome to the The Barrel Wiki! For additional help (such as claiming and comman
 * [Items](https://github.com/TheClassic36/TheBarrelGuide/wiki/Items)
 * [Custom Crafting Recipes](https://github.com/TheClassic36/TheBarrelGuide/wiki/Custom-Recipes)
 * [Custom Blocks](https://github.com/TheClassic36/TheBarrelGuide/wiki/Custom-Blocks)
+* [Temperature](https://github.com/TheClassic36/TheBarrelGuide/wiki/Temperature)
 
 ### Enhancements
 
 * [Alchemy (Cauldron Crafting)](https://github.com/TheClassic36/TheBarrelGuide/wiki/Alchemy)
 * [Mobs](https://github.com/TheClassic36/TheBarrelGuide/wiki/Mobs)
 * [Ender Dragon Fight](https://github.com/TheClassic36/TheBarrelGuide/wiki/Ender-Dragon-Fight)
+* [Seasonal Changes](https://github.com/TheClassic36/TheBarrelGuide/wiki/Seasonal-Changes)
 * [Misc Improvements](https://github.com/TheClassic36/TheBarrelGuide/wiki/Misc-Improvements)
 
 ## Other
