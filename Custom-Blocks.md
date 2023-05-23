@@ -1,4 +1,4 @@
-The Barrel adds a number of custom blocks. Their crafting recipes can be found via the in-game Recipe Book (the green book icon found in any crafting interface).
+Everfield Survival adds a number of custom blocks. Their crafting recipes can be found via the in-game Recipe Book (the green book icon found in any crafting interface).
 
 A list of our custom blocks can be found below:
 
