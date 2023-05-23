@@ -1,4 +1,4 @@
-The Barrel's Everfield server also has a few new items.
+Everfield Survival also has a few new items.
 
 - Torch of Lunacy
 	- A soul torch that makes Dune Blazes ignore you
