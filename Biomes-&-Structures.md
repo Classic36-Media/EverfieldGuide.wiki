@@ -1,4 +1,4 @@
-The Barrel Everfield completely overhauls terrain generation for the Overworld, Nether and the End.
+Everfield Survival completely overhauls terrain generation for the Overworld, Nether and the End.
 
 ## Overworld Biomes
 
