@@ -1,4 +1,4 @@
-The Barrel's Everfield server has a number of custom weapons and tools.
+Everfield Survival has a number of custom weapons and tools.
 
 ### Weapons
 
