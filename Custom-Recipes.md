@@ -1,4 +1,4 @@
-The Barrel Vanilla SMP & Everfield Survival server enhance the survival experience by adding a number of custom crafting & smelting recipes. The specific crafting recipes can be found in-game via the Recipe Book (green book in a crafting GUI)
+Everfield Survival enhances the survival experience by adding a number of custom crafting & smelting recipes. The specific crafting recipes can be found in-game via the Recipe Book (green book in a crafting GUI)
 
 - Rotten Flesh can be smelted in a regular furnace to be turned into Leather
 - Horse armour can be crafted with 6 materials (Gold, Iron or Diamond) and a Saddle
