@@ -2,11 +2,6 @@ Everfield Survival adds a number of custom blocks. Their crafting recipes can be
 
 A list of our custom blocks can be found below:
 
-- Cherry Blossom Leaves
-- Red Autumn Leaves
-- Orange Autumn Leaves
-- Yellow Autumn Leaves
-- Winter Leaves
 - Polished Stone
 - Acacia Boards
 - Birch Boards
