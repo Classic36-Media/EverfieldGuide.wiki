@@ -13,3 +13,4 @@ These rules apply across the entire server, as well as our Discord. Punishments 
 * Game manipulation for a gameplay advantage is not allowed. 
    * This includes the use of mods, clients and resource packs for an unfair advantage.
    * Mods such as 5zig, OptiFine and Zoomify are allowed.
+      * Other client-side mods, such as AppleSkin or SkinLayers3D, are also allowed.
