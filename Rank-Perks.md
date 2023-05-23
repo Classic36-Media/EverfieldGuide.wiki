@@ -1,7 +1,7 @@
 ## Premium Rank
 
 Rank Cost: 500,000 Coins
-* Can only be purchased in Vanilla SMP or Everfield.
+* Can only be purchased in Survival.
 
 ### Global Perks
 
@@ -18,17 +18,12 @@ Rank Cost: 500,000 Coins
 * /fly
 * /ptimes
 
-### Vanilla SMP Perks
+### Survival Perks
 
 * /afk
 * /seen
 * /ptime
 * /editsign
-
-### Everfield Perks
-
-Same as Vanilla SMP, plus:
-
 * /tpaall
 * 8 total homes
 * Mine/place all spawner types
@@ -61,8 +56,8 @@ Same as Premium rank Hub perks.
 
 More coming soon!
 
-### Everfield Perks
+### Survival Perks
 
-Same as Premium rank Everfield perks, plus:
+Same as Premium rank Survival perks, plus:
 
 * 2 homes (10 total)
