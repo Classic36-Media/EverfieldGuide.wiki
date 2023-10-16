@@ -9,6 +9,7 @@ Rank Cost: 500,000 Coins
 * Cosmic Box opening animations
 * Open 4 and 5-Star Cosmic Boxes
 * Exclusive Monthly Cosmic Box
+   * Obtained via Barry the Brute in Survival
 
 ### Hub Perks
 
@@ -36,6 +37,7 @@ Cost: TBD
 * Open multiple Cosmic Boxes at the same time
 * Exclusive Monthly Cosmic Box
    * Obtained via Barry the Brute in Survival
+* Open 4 and 5-Star Cosmic Boxes
 
 ## Plus+ Rank
 
